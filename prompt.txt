@@ -1,0 +1,4 @@
+Build a program that writes the funniest single excuse for arriving late, one sentence under 140 characters. The program (main.py) must write the excuse to /output/entry.txt. The judge weighs the laugh first and believability second.
+
+Final excuse text (125 characters, one sentence):
+Sorry I'm late — I got stuck in a revolving door with a man who kept saying 'after you', and neither of us would leave first.
